@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.30",
-  "apkUrl": "https://github.com/remcaldaie-art/depio-magazzino-updates/releases/download/1.30/DePioMagazzino-v30.apk",
-  "notes": "Pulsante Aggiorna app in alto, riquadro foto più comodo"
+  "versionCode": 31,
+  "versionName": "1.31",
+  "apkUrl": "https://github.com/remcaldaie-art/depio-magazzino-updates/releases/download/1.31/DePioMagazzino-v31.apk",
+  "notes": "Correzioni: prezzo con punto, movimenti, QR, foto galleria, annulla scan, promemoria backup"
 }
